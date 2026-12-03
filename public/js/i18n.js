@@ -1,6 +1,6 @@
 (function () {
   const STORAGE_KEY = "rr_portfolio_lang";
-  const SUPPORTED = ["en", "ru", "kk"];
+  const SUPPORTED = ["en", "ru", "kk", "uz", "it"];
 
   function safeGetStorage(key) {
     try {
@@ -14,7 +14,7 @@
     try {
       window.localStorage.setItem(key, value);
     } catch (_) {
-      // Ignore storage quota or strict privacy mode blocks
+      // Fail gracefully when browser storage is disabled
     }
   }
 
@@ -24,15 +24,22 @@
     }, obj);
   }
 
+  function normalizeLangParam(raw) {
+    const clean = (raw || "").toLowerCase().trim();
+    if (clean === "uz-cyrl" || clean.startsWith("uz")) return "uz";
+    if (SUPPORTED.includes(clean)) return clean;
+    return "";
+  }
+
   function detectInitialLocale() {
     const params = new URLSearchParams(window.location.search);
-    const fromQuery = (params.get("lang") || "").toLowerCase();
-    if (SUPPORTED.includes(fromQuery)) {
+    const fromQuery = normalizeLangParam(params.get("lang"));
+    if (fromQuery) {
       return fromQuery;
     }
 
-    const stored = (safeGetStorage(STORAGE_KEY) || "").toLowerCase();
-    if (SUPPORTED.includes(stored)) {
+    const stored = normalizeLangParam(safeGetStorage(STORAGE_KEY));
+    if (stored) {
       return stored;
     }
 
@@ -47,6 +54,7 @@
 
   const I18nController = {
     current: "en",
+    supported: SUPPORTED.slice(),
 
     init: function () {
       const initial = detectInitialLocale();
@@ -105,6 +113,14 @@
         }
       });
 
+      document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-aria");
+        const val = getByPath(bundle, key);
+        if (typeof val === "string") {
+          el.setAttribute("aria-label", val);
+        }
+      });
+
       document.querySelectorAll(".lang-btn").forEach((btn) => {
         const isActive = btn.getAttribute("data-lang") === resolved;
         btn.setAttribute("aria-pressed", isActive ? "true" : "false");
@@ -118,7 +134,9 @@
         window.history.replaceState({}, "", url.toString());
       }
 
-      window.dispatchEvent(new CustomEvent("portfolio:localeChanged", { detail: { code: resolved, bundle: bundle } }));
+      window.dispatchEvent(new CustomEvent("portfolio:localeChanged", {
+        detail: { code: resolved, bundle: bundle }
+      }));
     }
   };
 
