@@ -405,6 +405,12 @@ textarea:focus-visible {
   color: #ffffff;
 }
 
+[data-theme="dark"] .filter-pill[aria-pressed="true"] {
+  background: #b91c1c;
+  border-color: #b91c1c;
+  color: #ffffff;
+}
+
 /* Coursework & Project Tags / Links */
 .status-chip {
   font-family: var(--font-mono);

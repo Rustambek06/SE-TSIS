@@ -285,7 +285,8 @@ window.PORTFOLIO_LOCALES = {
         emailInvalid: "Please enter a valid email address (e.g. name@domain.com).",
         messageShort: "Please write a message of at least 10 characters.",
         mailReady: "Validation passed — opening your default mail client.",
-        copied: "Formatted inquiry copied to clipboard."
+        copied: "Formatted inquiry copied to clipboard.",
+        copyFailed: "Clipboard access was blocked. Please copy manually or use Open Email Draft."
       }
     },
     footer: {
@@ -580,7 +581,8 @@ window.PORTFOLIO_LOCALES = {
         emailInvalid: "Пожалуйста, укажите корректный Email (например, name@domain.com).",
         messageShort: "Пожалуйста, напишите сообщение длиной не менее 10 символов.",
         mailReady: "Проверка успешна — открывается почтовое приложение.",
-        copied: "Отформатированное обращение скопировано в буфер обмена."
+        copied: "Отформатированное обращение скопировано в буфер обмена.",
+        copyFailed: "Доступ к буферу обмена заблокирован. Скопируйте вручную или откройте черновик."
       }
     },
     footer: {
@@ -875,7 +877,8 @@ window.PORTFOLIO_LOCALES = {
         emailInvalid: "Дұрыс Email мекенжайын енгізіңіз (мысалы, name@domain.com).",
         messageShort: "Кемінде 10 таңбадан тұратын хабарлама жазыңыз.",
         mailReady: "Тексеру сәтті өтті — пошта қолданбасы ашылуда.",
-        copied: "Пішімделген хабарлама алмасу буферіне көшірілді."
+        copied: "Пішімделген хабарлама алмасу буферіне көшірілді.",
+        copyFailed: "Алмасу буферіне рұқсат шектелген. Қолмен көшіріңіз немесе пошта жобасын ашыңыз."
       }
     },
     footer: {
@@ -1170,7 +1173,8 @@ window.PORTFOLIO_LOCALES = {
         emailInvalid: "Илтимос, тўғри Email манзилини киритинг (масалан, name@domain.com).",
         messageShort: "Илтимос, камида 10 та белгидан иборат хабар ёзинг.",
         mailReady: "Текширув муваффақиятли ўтди — почта дастури очилмоқда.",
-        copied: "Форматланган мурожаат хотирага нусхаланди."
+        copied: "Форматланган мурожаат хотирага нусхаланди.",
+        copyFailed: "Алмашинув буферига рухсат чекланган. Қўлда нусхаланг ёки почта қораламасини очинг."
       }
     },
     footer: {
@@ -1465,7 +1469,8 @@ window.PORTFOLIO_LOCALES = {
         emailInvalid: "Inserisci un indirizzo email valido (es. nome@dominio.it).",
         messageShort: "Scrivi un messaggio di almeno 10 caratteri.",
         mailReady: "Validazione completata — apertura del client email predefinito.",
-        copied: "Messaggio formattato copiato negli appunti."
+        copied: "Messaggio formattato copiato negli appunti.",
+        copyFailed: "Accesso agli appunti bloccato. Copia manualmente o usa Apri Bozza Email."
       }
     },
     footer: {

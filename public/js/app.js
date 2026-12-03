@@ -433,21 +433,54 @@
   function validateComposerInputs() {
     const bundle = window.I18nController.getBundle(window.I18nController.current);
     const v = bundle.connect.validation;
-    const name = (document.getElementById("sender-name").value || "").trim();
-    const email = (document.getElementById("sender-email").value || "").trim();
-    const message = (document.getElementById("sender-message").value || "").trim();
+    const nameEl = document.getElementById("sender-name");
+    const emailEl = document.getElementById("sender-email");
+    const messageEl = document.getElementById("sender-message");
+
+    [nameEl, emailEl, messageEl].forEach((el) => {
+      if (el) el.removeAttribute("aria-invalid");
+    });
+
+    const name = (nameEl ? nameEl.value : "").trim();
+    const email = (emailEl ? emailEl.value : "").trim();
+    const message = (messageEl ? messageEl.value : "").trim();
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
     if (name.length < 2) {
-      return { valid: false, error: v.nameRequired };
+      return { valid: false, error: v.nameRequired, field: nameEl };
     }
     if (!emailRegex.test(email)) {
-      return { valid: false, error: v.emailInvalid };
+      return { valid: false, error: v.emailInvalid, field: emailEl };
     }
     if (message.length < 10) {
-      return { valid: false, error: v.messageShort };
+      return { valid: false, error: v.messageShort, field: messageEl };
     }
     return { valid: true, name: name, email: email, message: message, messages: v };
+  }
+
+  function showValidationError(result) {
+    setFeedback(result.error, true);
+    if (result.field) {
+      result.field.setAttribute("aria-invalid", "true");
+      result.field.focus();
+    }
+  }
+
+  function legacyCopyText(text) {
+    try {
+      const area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.left = "-9999px";
+      document.body.appendChild(area);
+      area.select();
+      const ok = document.execCommand("copy");
+      document.body.removeChild(area);
+      return ok;
+    } catch (_) {
+      return false;
+    }
   }
 
   function setFeedback(text, isError) {
@@ -466,7 +499,7 @@
       event.preventDefault();
       const result = validateComposerInputs();
       if (!result.valid) {
-        setFeedback(result.error, true);
+        showValidationError(result);
         return;
       }
       setFeedback(result.messages.mailReady, false);
@@ -479,16 +512,26 @@
       copyBtn.addEventListener("click", function () {
         const result = validateComposerInputs();
         if (!result.valid) {
-          setFeedback(result.error, true);
+          showValidationError(result);
           return;
         }
         const formatted = "To: rusik.khanov06@gmail.com\nFrom: " + result.name + " <" + result.email + ">\n\n" + result.message;
         if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(formatted).then(function () {
-            setFeedback(result.messages.copied, false);
-          });
-        } else {
+          navigator.clipboard.writeText(formatted)
+            .then(function () {
+              setFeedback(result.messages.copied, false);
+            })
+            .catch(function () {
+              if (legacyCopyText(formatted)) {
+                setFeedback(result.messages.copied, false);
+              } else {
+                setFeedback(result.messages.copyFailed, true);
+              }
+            });
+        } else if (legacyCopyText(formatted)) {
           setFeedback(result.messages.copied, false);
+        } else {
+          setFeedback(result.messages.copyFailed, true);
         }
       });
     }

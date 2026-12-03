@@ -36,6 +36,11 @@
   padding-bottom: 72px;
 }
 
+.not-found-main {
+  min-height: 85vh;
+  justify-content: center;
+}
+
 .bento-section {
   display: flex;
   flex-direction: column;
