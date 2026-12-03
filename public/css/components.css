@@ -605,3 +605,30 @@ textarea:focus-visible {
 
 .form-feedback.is-error { color: var(--err-color); }
 .form-feedback.is-success { color: var(--ok-color); }
+
+/* Responsive Component Overrides (placed after base component rules) */
+.icon-btn.mobile-menu-btn {
+  display: none;
+}
+
+@media (max-width: 980px) {
+  .icon-btn.mobile-menu-btn {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 640px) {
+  .brand .brand-meta {
+    display: none;
+  }
+
+  .lang-btn {
+    padding: 5px 6.5px;
+    font-size: 0.71rem;
+  }
+
+  .bento-cell {
+    padding: 18px;
+  }
+}
+

@@ -113,10 +113,6 @@
   color: var(--text-muted);
 }
 
-.mobile-menu-btn {
-  display: none;
-}
-
 @media (max-width: 980px) {
   .span-8,
   .span-7,
@@ -131,10 +127,6 @@
     grid-template-columns: 1fr;
     flex-direction: column;
     align-items: flex-start;
-  }
-
-  .mobile-menu-btn {
-    display: inline-flex;
   }
 
   .primary-nav {
@@ -168,10 +160,6 @@
   .header-bar {
     min-height: 62px;
     gap: 8px;
-  }
-
-  .brand-meta {
-    display: none;
   }
 
   .form-row-2 {
