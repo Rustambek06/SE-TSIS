@@ -31,7 +31,7 @@ window.PORTFOLIO_LOCALES = {
       ],
       ctaProjects: "Inspect Engineering Systems",
       ctaConnect: "Professional Channels",
-      profileCoord: "NODE // ALMATY, KZ",
+      profileCoord: "ALMATY, KAZAKHSTAN",
       photoAlt: "Portrait of Rustambek Rustamkhanov",
       quickFacts: [
         "Origin: Karnak village, Turkestan Region · Based in Almaty",
@@ -326,7 +326,7 @@ window.PORTFOLIO_LOCALES = {
       ],
       ctaProjects: "Изучить инженерные проекты",
       ctaConnect: "Профессиональные каналы",
-      profileCoord: "УЗЕЛ // АЛМАТЫ, КАЗАХСТАН",
+      profileCoord: "АЛМАТЫ, КАЗАХСТАН",
       photoAlt: "Портрет Рустамбека Рустамханова",
       quickFacts: [
         "Родной край: с. Карнак, Туркестанская обл. · Живу в Алматы",
@@ -621,7 +621,7 @@ window.PORTFOLIO_LOCALES = {
       ],
       ctaProjects: "Инженерлік жүйелерді көру",
       ctaConnect: "Кәсіби арналар",
-      profileCoord: "ТҮЙІН // АЛМАТЫ, ҚАЗАҚСТАН",
+      profileCoord: "АЛМАТЫ, ҚАЗАҚСТАН",
       photoAlt: "Рустамбек Рустамхановтың портреті",
       quickFacts: [
         "Туған өлкесі: Қарнақ ауылы, Түркістан обл. · Алматы қ.",
@@ -916,7 +916,7 @@ window.PORTFOLIO_LOCALES = {
       ],
       ctaProjects: "Муҳандислик тизимларини кўриш",
       ctaConnect: "Касбий саҳифалар",
-      profileCoord: "ТУГУН // ОЛМАОТА, ҚОЗОҒИСТОН",
+      profileCoord: "ОЛМАОТА, ҚОЗОҒИСТОН",
       photoAlt: "Рустамбек Рустамханов портрети",
       quickFacts: [
         "Туғилган маскан: Қарноқ қишлоғи, Туркистон вил. · Олмаота",
@@ -1211,7 +1211,7 @@ window.PORTFOLIO_LOCALES = {
       ],
       ctaProjects: "Esplora i Progetti Ingegneristici",
       ctaConnect: "Canali Professionali",
-      profileCoord: "NODO // ALMATY, KAZAKISTAN",
+      profileCoord: "ALMATY, KAZAKISTAN",
       photoAlt: "Ritratto di Rustambek Rustamkhanov",
       quickFacts: [
         "Origine: Karnak, Regione del Turkestan · Base ad Almaty",
