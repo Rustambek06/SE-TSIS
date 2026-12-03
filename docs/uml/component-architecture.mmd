@@ -1,0 +1,37 @@
+flowchart LR
+    subgraph Host["InfinityFree Apache Server (/htdocs)"]
+        HTAccess[".htaccess (HTTPS Redirect, UTF-8, Security Headers, 404 Route)"]
+        IndexHTML["index.html (Semantic Landmarks & ARIA Shell)"]
+        ErrorHTML["404.html (Multilingual Fallback View)"]
+    end
+
+    subgraph Styles["Modular CSS3 Layer (public/css/)"]
+        Tokens["tokens.css (Design Tokens & Light/Dark Palettes)"]
+        Layout["layout.css (12-Col Swiss Bento Grid & Breakpoints)"]
+        Components["components.css (Cards, Pills, Timeline, Composer)"]
+        Animations["animations.css (Spotlight, Reveal & Reduced Motion)"]
+    end
+
+    subgraph Logic["Vanilla ES6 Layer (public/js/)"]
+        AppJS["app.js (Theme Engine, Filters, Form Validator, Spotlight)"]
+        I18nJS["i18n.js (Locale Router & Metadata Synchronizer)"]
+        LocalesJS["data/locales.js (EN, RU, KK, UZ-Cyrl, IT Content Store)"]
+    end
+
+    subgraph Assets["Static Media & Browser APIs"]
+        Portrait["assets/profile.jpg + Inline SVG RR Fallback"]
+        WebAPIs["Browser APIs (localStorage, History API, matchMedia, IntersectionObserver)"]
+    end
+
+    HTAccess --> IndexHTML
+    HTAccess --> ErrorHTML
+    IndexHTML --> Tokens
+    Tokens --> Layout
+    Layout --> Components
+    Components --> Animations
+    IndexHTML --> AppJS
+    AppJS --> I18nJS
+    I18nJS --> LocalesJS
+    IndexHTML --> Portrait
+    AppJS <--> WebAPIs
+    I18nJS <--> WebAPIs

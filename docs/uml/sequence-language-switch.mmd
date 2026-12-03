@@ -1,0 +1,17 @@
+sequenceDiagram
+    actor Visitor
+    participant Nav as "Header Language Pills (DOM)"
+    participant I18n as "I18nController (js/i18n.js)"
+    participant Dict as "LocalesBundle (js/data/locales.js)"
+    participant App as "UIController (js/app.js)"
+    participant Store as "URL & SafeStorage"
+
+    Visitor->>Nav: Clicks locale button (e.g. "KK" or "UZ")
+    Nav->>I18n: setLocale(targetCode)
+    I18n->>Dict: getDictionary(targetCode) with "en" fallback
+    Dict-->>I18n: Validated UTF-8 locale object
+    I18n->>I18n: Update <html lang> ("kk" or "uz-Cyrl"), <title> & <meta description>
+    I18n->>Nav: Update [data-i18n], placeholders, aria-labels & aria-pressed
+    I18n->>App: reRenderDynamicCards(activeCourseFilter, activeProjectFilter)
+    App-->>Nav: Re-render filtered Bento cards via textContent (scroll preserved)
+    I18n->>Store: history.replaceState(?lang=...) & try localStorage.setItem()

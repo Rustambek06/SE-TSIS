@@ -1,0 +1,30 @@
+flowchart TD
+    Entry["HTTPS Entry (/ or /index.html)"]
+    LocaleParam["Locale State (?lang=en | ru | kk | uz | it)"]
+    Header["Sticky Architectural Header (Nav + 5-Lang Switcher + Theme Toggle)"]
+
+    Sec01["01 // Identity (Hero Bio, Status, Portrait / RR Monogram)"]
+    Sec02["02 // Education (KBTU, Politechnika Krakowska, Kentau Daryn, Karnak Lyceum)"]
+    Sec03["03 // Coursework (Filterable Matrix: All | Systems & IoT | Software & Web | AI & Math)"]
+    Sec04["04 // Projects (5 Case Studies: Cold Chain IoT, PGT, CryptoWeb, PhysicsAR, Iris CAD)"]
+    Sec05["05 // Beyond Code & Trajectory (Olympiads, 11-City Exchange Map, Sports, MSc / NVIDIA Plan)"]
+    Sec06["06 // Connect & Privacy (Validated Composer, GitHub, LinkedIn, Privacy Notice)"]
+
+    ExtGitHub["External HTTPS: GitHub Repositories"]
+    ExtDemos["External HTTPS: Live Demos (Vercel / PythonAnywhere)"]
+    ExtLinkedIn["External HTTPS: LinkedIn Profile"]
+    Err404["Fallback Error Page (/404.html)"]
+
+    Entry --> LocaleParam
+    LocaleParam --> Header
+    Header --> Sec01
+    Header --> Sec02
+    Header --> Sec03
+    Header --> Sec04
+    Header --> Sec05
+    Header --> Sec06
+
+    Sec04 -->|"rel=noopener noreferrer"| ExtGitHub
+    Sec04 -->|"rel=noopener noreferrer"| ExtDemos
+    Sec06 -->|"rel=noopener noreferrer"| ExtLinkedIn
+    Err404 -->|"Return Home CTA"| Entry

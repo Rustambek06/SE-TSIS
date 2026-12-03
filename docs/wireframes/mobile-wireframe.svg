@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 780" width="390" height="780" font-family="monospace" font-size="10.5" fill="#1e293b">
+  <rect width="390" height="780" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <!-- Mobile Sticky Header -->
+  <rect x="14" y="14" width="362" height="58" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <text x="26" y="36" font-weight="bold">[RR] Rustambek</text>
+  <text x="270" y="36">[Theme] [Menu]</text>
+  <rect x="26" y="44" width="338" height="20" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="56" y="58" font-weight="bold">EN  |  RU  |  KK  |  UZ  |  IT</text>
+
+  <!-- 01 Hero Stacked -->
+  <rect x="14" y="84" width="362" height="132" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <text x="26" y="104" fill="#dc2626" font-weight="bold">01 // IDENTITY</text>
+  <rect x="26" y="114" width="56" height="56" fill="#e2e8f0" stroke="#64748b" stroke-dasharray="3 2"/>
+  <text x="36" y="146" font-weight="bold">Photo</text>
+  <text x="92" y="128" font-weight="bold">Rustambek Rustamkhanov</text>
+  <text x="92" y="146" font-size="9.5" fill="#475569">KBTU BSc · PK Exchange</text>
+  <text x="92" y="162" font-size="9.5" fill="#475569">IoT · Full-Stack · Robotics</text>
+  <rect x="26" y="180" width="160" height="24" fill="#0f172a"/>
+  <text x="56" y="196" fill="#ffffff">View Projects</text>
+  <rect x="196" y="180" width="168" height="24" fill="#f1f5f9" stroke="#64748b"/>
+  <text x="242" y="196">Connect</text>
+
+  <!-- 02 Education Stacked -->
+  <rect x="14" y="228" width="362" height="96" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <text x="26" y="248" fill="#dc2626" font-weight="bold">02 // EDUCATION</text>
+  <text x="26" y="268">• KBTU SITE (2024–Now) &amp; PK Exchange (2026)</text>
+  <text x="26" y="286">• Kentau "Daryn" (Altyn Belgi, 2019–2024)</text>
+  <text x="26" y="304">• Karnak M. Kashgari Lyceum (2012–2019)</text>
+
+  <!-- 03 Coursework Stacked -->
+  <rect x="14" y="336" width="362" height="102" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <text x="26" y="356" fill="#dc2626" font-weight="bold">03 // COURSEWORK MATRIX</text>
+  <rect x="26" y="364" width="338" height="20" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="34" y="378" font-size="9.5">[All] [Systems/IoT] [Software] [AI/Math]</text>
+  <text x="26" y="402">Single-column cards (zero horizontal scroll)</text>
+  <text x="26" y="420" fill="#475569">IoT · OOP · DSA · ML · Networks · CAD</text>
+
+  <!-- 04 Projects Stacked -->
+  <rect x="14" y="450" width="362" height="108" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <text x="26" y="470" fill="#dc2626" font-weight="bold">04 // PROJECTS (5 CARDS)</text>
+  <text x="26" y="490">1. Cold Chain IoT (ESP32, MQTT, Grafana)</text>
+  <text x="26" y="508">2. PGT Tracker  |  3. CryptoWeb</text>
+  <text x="26" y="526">4. PhysicsAR    |  5. Iris Diaphragm CAD</text>
+  <text x="26" y="544" font-size="9.5" fill="#475569">Full-width tap targets (&gt;= 44px height)</text>
+
+  <!-- 05 Trajectory & Honors -->
+  <rect x="14" y="570" width="362" height="92" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <text x="26" y="590" fill="#dc2626" font-weight="bold">05 // HONORS, LIFE &amp; TRAJECTORY</text>
+  <text x="26" y="610">Olympiads · 11 EU Cities · AC Milan · Chess</text>
+  <text x="26" y="628">Goal: MSc Robotics / Bio-Robotics -&gt; NVIDIA</text>
+  <text x="26" y="646" font-size="9.5" fill="#475569">Wrap-friendly pill badges on 360px-390px</text>
+
+  <!-- 06 Connect & Privacy -->
+  <rect x="14" y="674" width="362" height="92" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <text x="26" y="694" fill="#dc2626" font-weight="bold">06 // CONNECT &amp; PRIVACY</text>
+  <text x="26" y="714">Validated Form + [GitHub] [LinkedIn]</text>
+  <text x="26" y="734" font-size="9.5" fill="#475569">Localized aria-live errors (EN/RU/KK/UZ/IT)</text>
+  <text x="26" y="752" font-size="9.5" fill="#64748b">Footer Privacy Statement + Skip-to-Top</text>
+</svg>
