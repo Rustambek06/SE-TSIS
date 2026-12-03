@@ -1,0 +1,7 @@
+Based on my pre-code specifications in docs/01-requirements-and-backlog.md, docs/02-privacy-and-ethics.md, docs/03-architecture-and-design.md, and AGENTS.md, generate the first usable prototype (Iteration 1 / v1) of my personal website in public/ plus README.md.
+
+Constraints for v1:
+- Use pure semantic HTML5 (public/index.html), clean baseline CSS3 (public/css/), and vanilla ES6 JS (public/js/data/locales.js, public/js/i18n.js, public/js/app.js) compatible with InfinityFree /htdocs.
+- Include the mandatory trilingual baseline (en, ru, kk) across all 6 sections (Identity, Education at KBTU & Politechnika Krakowska, Completed Coursework without any grades/GPA, my 5 Engineering Projects, Achievements & Future MSc/NVIDIA Trajectory, and Safe Contact + Privacy Statement).
+- Enforce strict privacy boundaries (no Student ID, no exact DOB, no GPA/grades, no phone/address) and render all strings via textContent.
+- Archive a copy of this exact initial prompt and the v1 output snapshot in docs/v1-snapshot/ for Task #04 evidence, then start a local preview server so I can inspect v1.

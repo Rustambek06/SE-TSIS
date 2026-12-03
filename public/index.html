@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rustambek Rustamkhanov — Computer Systems &amp; Software Portfolio</title>
+  <meta name="description" content="Personal engineering portfolio of Rustambek Rustamkhanov, Computer Systems and Software student at KBTU and exchange alumnus at Politechnika Krakowska.">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/animations.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="nav.skip">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="#identity" aria-label="Rustambek Rustamkhanov Home">
+        <span class="brand-mark" aria-hidden="true">RR</span>
+        <span class="brand-text">Rustambek</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary sections">
+        <ul class="nav-list">
+          <li><a href="#identity" data-i18n="nav.identity">01. Identity</a></li>
+          <li><a href="#education" data-i18n="nav.education">02. Education</a></li>
+          <li><a href="#coursework" data-i18n="nav.coursework">03. Coursework</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">04. Projects</a></li>
+          <li><a href="#trajectory" data-i18n="nav.trajectory">05. Trajectory</a></li>
+          <li><a href="#connect" data-i18n="nav.connect">06. Connect</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switcher" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+        <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">KK</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-stack">
+    <!-- 01 // IDENTITY -->
+    <section id="identity" class="section-block hero-section" aria-labelledby="identity-heading">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="section-index" data-i18n="identity.index">01 // IDENTITY</p>
+          <p class="status-pill" data-i18n="identity.badge">KBTU BSc · Politechnika Krakowska Exchange</p>
+          <h1 id="identity-heading" class="hero-title" data-i18n="identity.name">Rustambek Rustamkhanov</h1>
+          <p class="hero-role" data-i18n="identity.role">Computer Systems &amp; Software Engineering Student</p>
+          <p class="hero-summary" data-i18n="identity.summary">
+            Third-year undergraduate at Kazakh-British Technical University (SITE) building reliable systems across IoT telemetry, full-stack web applications, interactive cryptography, and 3D mechanical CAD.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects" data-i18n="identity.ctaProjects">Explore Engineering Projects</a>
+            <a class="btn btn-secondary" href="#connect" data-i18n="identity.ctaConnect">Contact &amp; Links</a>
+          </div>
+        </div>
+
+        <aside class="portrait-card" aria-label="Profile portrait and summary facts">
+          <div class="portrait-frame">
+            <img
+              id="profile-img"
+              src="./assets/profile.jpg"
+              alt="Portrait of Rustambek Rustamkhanov"
+              data-i18n-alt="identity.photoAlt"
+              width="220"
+              height="220"
+            >
+            <div id="profile-fallback" class="portrait-fallback" hidden aria-hidden="true">
+              <span>RR</span>
+            </div>
+          </div>
+          <ul id="quick-facts" class="facts-list"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 02 // EDUCATION -->
+    <section id="education" class="section-block" aria-labelledby="education-heading">
+      <div class="section-header">
+        <p class="section-index" data-i18n="education.index">02 // EDUCATION</p>
+        <h2 id="education-heading" data-i18n="education.title">Academic Progression</h2>
+        <p class="section-lead" data-i18n="education.subtitle">
+          From foundational schooling in Karnak and Kentau to computer engineering studies in Almaty and Kraków.
+        </p>
+      </div>
+      <ol id="education-list" class="timeline-list"></ol>
+    </section>
+
+    <!-- 03 // COURSEWORK -->
+    <section id="coursework" class="section-block" aria-labelledby="coursework-heading">
+      <div class="section-header">
+        <p class="section-index" data-i18n="coursework.index">03 // COURSEWORK</p>
+        <h2 id="coursework-heading" data-i18n="coursework.title">Completed &amp; Current University Subjects</h2>
+        <p class="section-lead" data-i18n="coursework.subtitle">
+          Selected engineering, software, and mathematical coursework completed at KBTU and Politechnika Krakowska (presented without private grade records).
+        </p>
+      </div>
+      <div id="coursework-grid" class="card-grid"></div>
+    </section>
+
+    <!-- 04 // PROJECTS -->
+    <section id="projects" class="section-block" aria-labelledby="projects-heading">
+      <div class="section-header">
+        <p class="section-index" data-i18n="projects.index">04 // PROJECTS &amp; SKILLS</p>
+        <h2 id="projects-heading" data-i18n="projects.title">Engineering Projects &amp; Applied Systems</h2>
+        <p class="section-lead" data-i18n="projects.subtitle">
+          Verified software, embedded IoT, augmented reality, and parametric CAD systems with public source code and technical documentation.
+        </p>
+      </div>
+      <div id="projects-grid" class="project-grid"></div>
+    </section>
+
+    <!-- 05 // ACHIEVEMENTS, INTERESTS & TRAJECTORY -->
+    <section id="trajectory" class="section-block" aria-labelledby="trajectory-heading">
+      <div class="section-header">
+        <p class="section-index" data-i18n="trajectory.index">05 // HONORS, INTERESTS &amp; TRAJECTORY</p>
+        <h2 id="trajectory-heading" data-i18n="trajectory.title">Achievements, Beyond Code &amp; Future Plans</h2>
+      </div>
+
+      <div class="dual-grid">
+        <article class="panel-card">
+          <h3 data-i18n="trajectory.honorsTitle">Academic &amp; Olympiad Honors</h3>
+          <ul id="honors-list" class="bullet-list"></ul>
+        </article>
+
+        <article class="panel-card">
+          <h3 data-i18n="trajectory.lifeTitle">Languages, Exchange Journey &amp; Sports</h3>
+          <p id="life-summary" class="body-copy"></p>
+          <div id="cities-list" class="tag-row" aria-label="Visited European cities"></div>
+          <ul id="hobbies-list" class="bullet-list"></ul>
+        </article>
+      </div>
+
+      <article class="panel-card future-banner">
+        <h3 data-i18n="trajectory.futureTitle">Future Study &amp; Engineering Career Goals</h3>
+        <p id="future-copy" class="body-copy"></p>
+      </article>
+    </section>
+
+    <!-- 06 // CONNECT & PRIVACY -->
+    <section id="connect" class="section-block" aria-labelledby="connect-heading">
+      <div class="section-header">
+        <p class="section-index" data-i18n="connect.index">06 // CONNECT &amp; PRIVACY</p>
+        <h2 id="connect-heading" data-i18n="connect.title">Professional Links &amp; Direct Message</h2>
+        <p class="section-lead" data-i18n="connect.subtitle">
+          Reach out through verified engineering profiles or compose a validated message directly in your browser.
+        </p>
+      </div>
+
+      <div class="dual-grid">
+        <div class="panel-card">
+          <h3 data-i18n="connect.profilesTitle">Verified Channels</h3>
+          <ul class="channel-list">
+            <li>
+              <a href="https://github.com/Rustambek06" target="_blank" rel="noopener noreferrer">
+                GitHub — github.com/Rustambek06
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/rustambek-rustamkhanov-b2a075276/" target="_blank" rel="noopener noreferrer">
+                LinkedIn — Rustambek Rustamkhanov
+              </a>
+            </li>
+            <li>
+              <a href="mailto:rusik.khanov06@gmail.com">
+                Email — rusik.khanov06@gmail.com
+              </a>
+            </li>
+          </ul>
+
+          <div class="privacy-box">
+            <h4 data-i18n="connect.privacyTitle">Privacy &amp; Data Ethics Statement</h4>
+            <p data-i18n="connect.privacyBody">
+              This website uses zero tracking cookies or external analytics, stores only your chosen language locally in your browser, and intentionally omits private identifiers, phone numbers, home addresses, academic grades, and official documents.
+            </p>
+          </div>
+        </div>
+
+        <form id="contact-form" class="panel-card contact-form" novalidate>
+          <h3 data-i18n="connect.formTitle">Message Composer</h3>
+
+          <div class="field-group">
+            <label for="sender-name" data-i18n="connect.nameLabel">Your Name</label>
+            <input id="sender-name" name="name" type="text" required autocomplete="name" data-i18n-placeholder="connect.namePlaceholder" placeholder="Enter your name">
+          </div>
+
+          <div class="field-group">
+            <label for="sender-email" data-i18n="connect.emailLabel">Your Email</label>
+            <input id="sender-email" name="email" type="email" required autocomplete="email" data-i18n-placeholder="connect.emailPlaceholder" placeholder="name@example.com">
+          </div>
+
+          <div class="field-group">
+            <label for="sender-message" data-i18n="connect.messageLabel">Message</label>
+            <textarea id="sender-message" name="message" rows="4" required data-i18n-placeholder="connect.messagePlaceholder" placeholder="Write a concise message regarding collaboration, projects, or internships..."></textarea>
+          </div>
+
+          <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" data-i18n="connect.submitMail">Open Email Draft</button>
+            <button type="button" id="copy-message-btn" class="btn btn-secondary" data-i18n="connect.copyBtn">Copy Formatted Message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p data-i18n="footer.copy">© 2026 Rustambek Rustamkhanov · KBTU Computer Systems &amp; Software · Built with Semantic HTML5, CSS3 &amp; Vanilla ES6.</p>
+      <a href="#identity" data-i18n="footer.backTop">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="./js/data/locales.js"></script>
+  <script src="./js/i18n.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
