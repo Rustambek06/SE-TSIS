@@ -1,0 +1,20 @@
+# Course handouts, personal documents & private transcripts (NEVER commit per Slide 10)
+*.pdf
+!docs/**/*.svg
+
+# Local build & packaging artifacts
+dist/
+submission/
+
+# OS & editor metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Optional local dependencies / logs
+node_modules/
+*.log
+.env
+.env.*
