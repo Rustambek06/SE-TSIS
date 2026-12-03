@@ -19,7 +19,7 @@ Guarantee complete, natural, and lossless five-language support across `en`, `ru
 2. **UTF-8 Script & Orthography Verification:**
    - **Kazakh (`kk`):** Confirm proper Kazakh Cyrillic letters (`Ә, І, Ң, Ғ, Ү, Ұ, Қ, Ө, Һ`) and accurate academic terminology (e.g., *Есептеу техникасы және бағдарламалық қамтамасыз ету*).
    - **Russian (`ru`):** Confirm clean Cyrillic UTF-8 encoding without mojibake.
-   - **Uzbek (`uz`):** Confirm standard Latin orthography (`Oʻ`, `Gʻ`, `Sh`, `Ch`, apostrophe consistency) and natural phrasing.
+   - **Uzbek (`uz` / `uz-Cyrl`):** Confirm Kazakhstan Cyrillic Uzbek orthography (`Ўзбекча`: `Ў, Қ, Ғ, Ҳ`, `ў, қ, ғ, ҳ`) and natural native phrasing rather than auto-transliterated Latin.
    - **Italian (`it`):** Confirm proper grave/acute accents (`à, è, é, ì, ò, ù`) and idiomatic academic/engineering terminology.
 3. **Stateful Switching & Accessibility:**
    - Switching languages must update `document.documentElement.lang`, `document.title`, `<meta name="description">`, and `aria-pressed` states on language selector buttons.

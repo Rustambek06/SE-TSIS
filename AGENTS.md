@@ -36,7 +36,7 @@ This repository follows a traceable Software Engineering lifecycle across Requir
   - `en` — English
   - `ru` — Russian (Cyrillic UTF-8)
   - `kk` — Kazakh (Cyrillic UTF-8 including `Ә, І, Ң, Ғ, Ү, Ұ, Қ, Ө, Һ`)
-  - `uz` — Uzbek (Latin UTF-8 including `Oʻ, Gʻ, Sh, Ch` — native mother tongue)
+  - `uz` (`uz-Cyrl`) — Uzbek in Kazakhstan Cyrillic UTF-8 (`Ўзбекча`, including `Ў, Қ, Ғ, Ҳ` — native mother tongue)
   - `it` — Italian (UTF-8 including accented vowels `à, è, é, ì, ò, ù`)
 - **Language Switching:** Switching locales must dynamically update `<html lang="...">`, `<title>`, `<meta name="description">`, navigation labels, interactive filter buttons, form validation messages, and URL query state (`?lang=`) without losing scroll position or UI state.
 - **Accessibility (WCAG 2.1 AA):** Include a skip-to-content link, semantic landmarks (`<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`), visible `:focus-visible` outlines, accessible `aria-pressed` / `aria-label` states, and meaningful `alt` text on images with graceful `onerror` fallback.
