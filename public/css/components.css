@@ -47,23 +47,10 @@ textarea:focus-visible {
   border: 1px solid var(--accent);
 }
 
-.brand-meta {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.15;
-}
-
 .brand-name {
   font-weight: 800;
   font-size: 0.96rem;
   letter-spacing: -0.01em;
-}
-
-.brand-coord {
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  color: var(--accent);
-  font-weight: 600;
 }
 
 .nav-links {
@@ -618,7 +605,7 @@ textarea:focus-visible {
 }
 
 @media (max-width: 640px) {
-  .brand .brand-meta {
+  .brand .brand-name {
     display: none;
   }
 
